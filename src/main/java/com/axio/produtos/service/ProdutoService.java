@@ -1,5 +1,8 @@
 package com.axio.produtos.service;
 
+import java.util.ArrayList;
+import java.util.List;
+
 import org.springframework.stereotype.Service;
 
 import com.axio.produtos.dto.ProdutoRequestDTO;
@@ -42,6 +45,17 @@ public class ProdutoService {
         Produto produtoSalvo = produtoRepository.save(produto);
 
         return converterParaResponse(produtoSalvo);
+    }
+
+    public List<ProdutoResponseDTO> listar() {
+        List<Produto> produtos = produtoRepository.findAll();
+        List<ProdutoResponseDTO> resposta = new ArrayList<>();
+
+        for (Produto produto : produtos) {
+            resposta.add(converterParaResponse(produto));
+        }
+
+        return resposta;
     }
 
     // FUNCOES PRIVADAS
