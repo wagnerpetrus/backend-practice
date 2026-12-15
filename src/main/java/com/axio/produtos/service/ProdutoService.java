@@ -1,0 +1,62 @@
+package com.axio.produtos.service;
+
+import org.springframework.stereotype.Service;
+
+import com.axio.produtos.dto.ProdutoRequestDTO;
+import com.axio.produtos.dto.ProdutoResponseDTO;
+import com.axio.produtos.model.Produto;
+import com.axio.produtos.repository.ProdutoRepository;
+
+@Service
+public class ProdutoService {
+
+    // Injeção de dependencia (DI)
+    private final ProdutoRepository produtoRepository;
+
+    // Construtor passando o repository
+    public ProdutoService(ProdutoRepository produtoRepository) {
+        this.produtoRepository = produtoRepository;
+    }
+
+    private ProdutoResponseDTO converterParaResponse(Produto produto){
+        return new ProdutoResponseDTO(
+            produto.getId(),
+            produto.getNome(),
+            produto.getPreco(),
+            produto.getQuantidade()
+        );
+    }
+
+    // Cadastra produto (RequestDTO -> Entity -> ResponseDTO)
+    public ProdutoResponseDTO cadastrar(ProdutoRequestDTO dados){
+
+        validarProduto(dados);
+
+        // Entity Produto
+        Produto produto = new Produto(
+            dados.nome(),
+            dados.preco(),
+            dados.quantidade()
+        );
+
+        Produto produtoSalvo = produtoRepository.save(produto);
+
+        return converterParaResponse(produtoSalvo);
+    }
+
+    // FUNCOES PRIVADAS
+    private void validarProduto(ProdutoRequestDTO dados) {
+
+        if (dados.nome() == null || dados.nome().isBlank()) {
+            throw new IllegalArgumentException("Nome inválido");
+        }
+        
+        if (dados.preco() <= 0) {
+            throw new IllegalArgumentException("Preço deve ser maior que zero");
+        }
+
+        if (dados.quantidade() == null || dados.quantidade() < 0) {
+            throw new IllegalArgumentException("Quantidade inválida");
+        }
+    }
+}
