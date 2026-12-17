@@ -3,7 +3,9 @@ package com.axio.produtos.service;
 import java.util.ArrayList;
 import java.util.List;
 
+import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
+import org.springframework.web.server.ResponseStatusException;
 
 import com.axio.produtos.dto.ProdutoRequestDTO;
 import com.axio.produtos.dto.ProdutoResponseDTO;
@@ -58,6 +60,19 @@ public class ProdutoService {
         return resposta;
     }
 
+    public ProdutoResponseDTO buscarPorId(Long id) {
+
+        validarId(id);
+
+        Produto produto = produtoRepository.findById(id)
+        .orElseThrow(() -> new ResponseStatusException(
+            HttpStatus.NOT_FOUND,
+            "Produto não encontrado"
+        ));
+
+        return converterParaResponse(produto);
+    }
+
     // FUNCOES PRIVADAS
     private void validarProduto(ProdutoRequestDTO dados) {
 
@@ -71,6 +86,12 @@ public class ProdutoService {
 
         if (dados.quantidade() == null || dados.quantidade() < 0) {
             throw new IllegalArgumentException("Quantidade inválida");
+        }
+    }
+
+    private void validarId(Long id) {
+        if (id == null || id <= 0) {
+            throw new IllegalArgumentException("Id inválido");
         }
     }
 }

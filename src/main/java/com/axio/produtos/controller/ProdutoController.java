@@ -3,6 +3,7 @@ package com.axio.produtos.controller;
 import java.util.List;
 
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -27,8 +28,15 @@ public class ProdutoController {
         return produtoService.cadastrar(dados);
     }
 
+    // Requisicao HTTP GET
     @GetMapping
     public List<ProdutoResponseDTO> listar() {
         return produtoService.listar();
+    }
+
+    // Requisicao HTTP GET com ID sendo passado
+    @GetMapping("/{id}")
+    public ProdutoResponseDTO buscarPorId(@PathVariable Long id) {
+        return produtoService.buscarPorId(id);
     }
 }
