@@ -1,4 +1,4 @@
-package com.axio.produtos.dto;
+package com.axio.produtos.dto.produto;
 
 public record ProdutoResponseDTO(
     Long id,

@@ -1,5 +1,4 @@
-package com.axio.produtos.dto;
-
+package com.axio.produtos.dto.produto;
 
 public record ProdutoRequestDTO(
     String nome,

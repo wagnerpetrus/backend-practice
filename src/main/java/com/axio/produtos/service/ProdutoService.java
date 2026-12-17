@@ -7,8 +7,8 @@ import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.web.server.ResponseStatusException;
 
-import com.axio.produtos.dto.ProdutoRequestDTO;
-import com.axio.produtos.dto.ProdutoResponseDTO;
+import com.axio.produtos.dto.produto.ProdutoRequestDTO;
+import com.axio.produtos.dto.produto.ProdutoResponseDTO;
 import com.axio.produtos.model.Produto;
 import com.axio.produtos.repository.ProdutoRepository;
 

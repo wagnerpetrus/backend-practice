@@ -9,8 +9,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.axio.produtos.dto.ProdutoRequestDTO;
-import com.axio.produtos.dto.ProdutoResponseDTO;
+import com.axio.produtos.dto.produto.ProdutoRequestDTO;
+import com.axio.produtos.dto.produto.ProdutoResponseDTO;
 import com.axio.produtos.service.ProdutoService;
 
 @RestController
