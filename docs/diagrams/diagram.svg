@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2250" viewBox="0 0 1200 2250">
+<rect width="1200" height="2250" fill="#f0eafb"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a76b8"/></marker></defs>
+<circle cx="604" cy="137" r="112" fill="#786ea0" opacity="0.25"/>
+<circle cx="600" cy="130" r="112" fill="#e2e8fa" stroke="#968cb9" stroke-width="2"/>
+<text x="600" y="142" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="32" font-weight="bold" fill="#1e1c28" text-anchor="middle">HTTP Client</text>
+<rect x="45" y="420" width="1110" height="420" rx="36" fill="#dbe4f7"/>
+<text x="80" y="462" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="26" letter-spacing="8" fill="#5a6eb4">REST API</text>
+<rect x="45" y="1230" width="1110" height="420" rx="36" fill="#f7e8d8"/>
+<text x="380" y="1272" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="26" letter-spacing="8" fill="#aa7846">DOMAIN SERVICES</text>
+<rect x="45" y="1940" width="1110" height="220" rx="36" fill="#d9ece2"/>
+<text x="450" y="1982" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="26" letter-spacing="8" fill="#468c6e">PERSISTENCE</text>
+<rect x="109" y="527" width="450" height="135" rx="22" fill="#786ea0" opacity="0.25"/>
+<rect x="105" y="520" width="450" height="135" rx="22" fill="#eef1fc" stroke="#968cB9" stroke-width="2"/>
+<text x="133" y="572" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="33" font-weight="bold" fill="#1e1c28">Category Controller</text>
+<text x="133" y="616" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="25" fill="#6e688c">CategoriaController.java</text>
+<rect x="649" y="527" width="450" height="135" rx="22" fill="#786ea0" opacity="0.25"/>
+<rect x="645" y="520" width="450" height="135" rx="22" fill="#eef1fc" stroke="#968cB9" stroke-width="2"/>
+<text x="673" y="572" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="33" font-weight="bold" fill="#1e1c28">Product Controller</text>
+<text x="673" y="616" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="25" fill="#6e688c">ProdutoController.java</text>
+<rect x="109" y="1337" width="450" height="135" rx="22" fill="#786ea0" opacity="0.25"/>
+<rect x="105" y="1330" width="450" height="135" rx="22" fill="#fcf4ea" stroke="#968cB9" stroke-width="2"/>
+<text x="133" y="1382" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="33" font-weight="bold" fill="#1e1c28">Category Service</text>
+<text x="133" y="1426" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="25" fill="#6e688c">CategoriaService.java</text>
+<rect x="649" y="1337" width="450" height="135" rx="22" fill="#786ea0" opacity="0.25"/>
+<rect x="645" y="1330" width="450" height="135" rx="22" fill="#fcf4ea" stroke="#968cB9" stroke-width="2"/>
+<text x="673" y="1382" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="33" font-weight="bold" fill="#1e1c28">Product Service</text>
+<text x="673" y="1426" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="25" fill="#6e688c">ProdutoService.java</text>
+<rect x="109" y="2017" width="450" height="135" rx="22" fill="#786ea0" opacity="0.25"/>
+<rect x="105" y="2010" width="450" height="135" rx="22" fill="#ecf7f1" stroke="#968cB9" stroke-width="2"/>
+<text x="133" y="2062" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="33" font-weight="bold" fill="#1e1c28">Category Repository</text>
+<text x="133" y="2106" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="25" fill="#6e688c">CategoriaRepository.java</text>
+<rect x="649" y="2017" width="450" height="135" rx="22" fill="#786ea0" opacity="0.25"/>
+<rect x="645" y="2010" width="450" height="135" rx="22" fill="#ecf7f1" stroke="#968cB9" stroke-width="2"/>
+<text x="673" y="2062" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="33" font-weight="bold" fill="#1e1c28">Product Repository</text>
+<text x="673" y="2106" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="25" fill="#6e688c">ProdutoRepository.java</text>
+<polyline points="520,215 520,300 250,300 250,520" fill="none" stroke="#8a76b8" stroke-width="4" marker-end="url(#arr)"/>
+<polyline points="680,215 680,300 950,300 950,520" fill="none" stroke="#8a76b8" stroke-width="4" marker-end="url(#arr)"/>
+<polyline points="415,520 415,375 560,375 560,238" fill="none" stroke="#8a76b8" stroke-width="4" marker-end="url(#arr)"/>
+<polyline points="785,520 785,375 640,375 640,238" fill="none" stroke="#8a76b8" stroke-width="4" marker-end="url(#arr)"/>
+<text x="250" y="405" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="24" fill="#6b6480" text-anchor="middle">sends requests</text>
+<text x="950" y="405" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="24" fill="#6b6480" text-anchor="middle">sends requests</text>
+<text x="415" y="345" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="24" fill="#6b6480" text-anchor="middle">returns JSON</text>
+<text x="785" y="345" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="24" fill="#6b6480" text-anchor="middle">returns JSON</text>
+<polyline points="285,655 285,1330" fill="none" stroke="#8a76b8" stroke-width="4" marker-end="url(#arr)"/>
+<polyline points="375,1330 375,655" fill="none" stroke="#8a76b8" stroke-width="4" marker-end="url(#arr)"/>
+<text x="285" y="900" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="24" fill="#6b6480" text-anchor="middle">delega</text>
+<text x="375" y="900" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="24" fill="#6b6480" text-anchor="middle">retorna</text>
+<rect x="210.5" y="1026" width="239" height="48" rx="24" fill="#f6f2fd" stroke="#8a76b8" stroke-width="2"/>
+<text x="330" y="1058" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="23" fill="#6b6480" text-anchor="middle">CategoriaDTOs</text>
+<polyline points="825,655 825,1330" fill="none" stroke="#8a76b8" stroke-width="4" marker-end="url(#arr)"/>
+<polyline points="915,1330 915,655" fill="none" stroke="#8a76b8" stroke-width="4" marker-end="url(#arr)"/>
+<text x="825" y="900" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="24" fill="#6b6480" text-anchor="middle">delega</text>
+<text x="915" y="900" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="24" fill="#6b6480" text-anchor="middle">retorna</text>
+<rect x="765.5" y="1026" width="209" height="48" rx="24" fill="#f6f2fd" stroke="#8a76b8" stroke-width="2"/>
+<text x="870" y="1058" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="23" fill="#6b6480" text-anchor="middle">ProdutoDTOs</text>
+<polyline points="285,1465 285,2010" fill="none" stroke="#8a76b8" stroke-width="4" marker-end="url(#arr)"/>
+<polyline points="375,2010 375,1465" fill="none" stroke="#8a76b8" stroke-width="4" marker-end="url(#arr)"/>
+<text x="285" y="1710" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="24" fill="#6b6480" text-anchor="middle">salva/consulta</text>
+<text x="375" y="1710" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="24" fill="#6b6480" text-anchor="middle">retorna</text>
+<rect x="203.0" y="1826" width="254" height="48" rx="24" fill="#f6f2fd" stroke="#8a76b8" stroke-width="2"/>
+<text x="330" y="1858" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="23" fill="#6b6480" text-anchor="middle">Categoria.java</text>
+<polyline points="825,1465 825,2010" fill="none" stroke="#8a76b8" stroke-width="4" marker-end="url(#arr)"/>
+<polyline points="915,2010 915,1465" fill="none" stroke="#8a76b8" stroke-width="4" marker-end="url(#arr)"/>
+<text x="825" y="1710" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="24" fill="#6b6480" text-anchor="middle">salva/consulta</text>
+<text x="915" y="1710" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="24" fill="#6b6480" text-anchor="middle">retorna</text>
+<rect x="758.0" y="1826" width="224" height="48" rx="24" fill="#f6f2fd" stroke="#8a76b8" stroke-width="2"/>
+<text x="870" y="1858" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="23" fill="#6b6480" text-anchor="middle">Produto.java</text>
+<text x="600" y="2215" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="22" fill="#6b6480" text-anchor="middle">DTO e Entity são os dados transportados entre as camadas, não camadas que delegam. · backend-practice</text>
+</svg>
